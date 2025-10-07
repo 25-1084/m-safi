@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M-Safi - Premium Cleaning Services</title>
+    <style>
+        /* CSS Practical Solutions */
+        
+        /* 1. Styling a Page Header */
+        h1 {
+            color: red;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* 2. Creating a Highlight Class */
+        .highlight {
+            font-weight: bold;
+            background-color: yellow;
+            font-size: 20px;
+        }
+
+        /* 3. Box Model Practice */
+        .box-model-demo {
+            margin: 20px;
+            padding: 10px;
+            border: 2px solid black;
+        }
+
+        /* 4. Responsive Design */
+        @media (max-width: 600px) {
+            body {
+                background-color: lightblue;
+            }
+        }
+
+        /* 5. Background Image */
+        .banner {
+            background-image: url('https://via.placeholder.com/1200x400');
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* 6. Transition Effect */
+        .transition-button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            transition: background-color 0.5s ease;
+        }
+        
+        .transition-button:hover {
+            background-color: green;
+        }
+
+        /* 7. Absolute vs Relative Positioning */
+        .positioning-demo {
+            position: relative;
+            height: 200px;
+            border: 1px solid #ccc;
+            margin: 20px 0;
+        }
+        
+        .relative-box {
+            position: relative;
+            top: 20px;
+            left: 20px;
+            width: 100px;
+            height: 100px;
+            background-color: lightcoral;
+        }
+        
+        .absolute-box {
+            position: absolute;
+            top: 50px;
+            right: 50px;
+            width: 100px;
+            height: 100px;
+            background-color: lightblue;
+        }
+
+        /* 8. Using Different CSS Units */
+        .parent-font {
+            font-size: 20px;
+        }
+        
+        .px-unit {
+            font-size: 16px;
+        }
+        
+        .em-unit {
+            font-size: 1.5em;
+        }
+        
+        .rem-unit {
+            font-size: 1.2rem;
+        }
+
+        /* 9. Grid or Flex Layout */
+        .two-column-layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        /* 10. Color Formats */
+        .rgb-color {
+            color: rgb(255,0,0);
+        }
+        
+        .hex-color {
+            color: #00ff00;
+        }
+        
+        .hsl-color {
+            color: hsl(240, 100%, 50%);
+        }
+
+        /* Website Styling */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #3498db;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 1.5rem;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #3498db;
+        }
+        
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        section {
+            margin-bottom: 3rem;
+        }
+        
+        .welcome {
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        .welcome h1 {
+            margin-bottom: 1rem;
+        }
+        
+        .welcome p {
+            max-width: 800px;
+            margin: 0 auto 2rem;
+        }
+        
+        .services ul {
+            list-style-position: inside;
+            margin-left: 1rem;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+        
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #f2f2f2;
+        }
+        
+        .video-container {
+            margin: 2rem 0;
+        }
+        
+        video {
+            width: 500px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        
+        footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .contact-info {
+            margin-bottom: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .two-column-layout {
+                grid-template-columns: 1fr;
+            }
+            
+            nav {
+                flex-direction: column;
+            }
+            
+            .nav-links {
+                margin-top: 1rem;
+            }
+            
+            .nav-links li {
+                margin: 0 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav>
+            <div class="logo">M-SAFI</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Welcome Section -->
+        <section id="home" class="welcome">
+            <h1>Welcome to M-Safi</h1>
+            <p class="highlight">Your trusted partner for premium cleaning solutions</p>
+            <p>At M-Safi, we provide professional cleaning services and products to make your spaces sparkle. Our team of experts uses eco-friendly products and modern techniques to deliver exceptional results.</p>
+            <button class="transition-button">Book a Service Today</button>
+        </section>
+
+        <!-- Banner Section -->
+        <section class="banner">
+            <h2 style="color: white; background-color: rgba(0,0,0,0.5); padding: 10px;">Transform Your Space with M-Safi</h2>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <h2>Our Services</h2>
+            <p>We offer a wide range of cleaning services tailored to your needs:</p>
+            <ul>
+                <li>Residential Cleaning</li>
+                <li>Commercial Office Cleaning</li>
+                <li>Carpet and Upholstery Cleaning</li>
+                <li>Window and Glass Cleaning</li>
+                <li>Deep Cleaning and Sanitization</li>
+            </ul>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products">
+            <h2>Our Cleaning Products</h2>
+            <table style="border: 2px solid #333;">
+                <caption>M-Safi Premium Cleaning Products</caption>
+                <tr>
+                    <th>Product Name</th>
+                    <th>Price</th>
+                    <th>Rating</th>
+                </tr>
+                <tr>
+                    <td>Eco-Friendly Multi-Surface Cleaner</td>
+                    <td>$12.99</td>
+                    <td>★★★★★</td>
+                </tr>
+                <tr>
+                    <td>Streak-Free Glass Cleaner</td>
+                    <td>$9.99</td>
+                    <td>★★★★☆</td>
+                </tr>
+                <tr>
+                    <td>Deep Carpet Cleaner</td>
+                    <td>$15.99</td>
+                    <td>★★★★★</td>
+                </tr>
+            </table>
+        </section>
+<img src="data:image/webp;base64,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" alt="housekeeping" width="300">
+<img src="" alt="washing a plane" width="300"/n>
+<img src="" alt="washing car" width="300"/n>
+<img src="" alt="wiping a solar panel" width="300"/n>
+
+
+        <!-- Video Section -->
+        <section class="video-container">
+            <h2>How to Use Our Products</h2>
+            <video controls width="500">
+                <source src="https://www.youtube.com/embed/0gKZp9sXTuI" type="video/mp4">
+                
+            </video>
+            <p>This tutorial video demonstrates the proper way to use our eco-friendly cleaning products for maximum effectiveness while ensuring safety for your family and the environment.</p>
+        </section>
+
+        <!-- Two-Column Layout Section -->
+        <section class="two-column-layout">
+            <div>
+                <h3>Why Choose M-Safi?</h3>
+                <ul>
+                    <li>Eco-friendly products</li>
+                    <li>Trained professionals</li>
+                    <li>Flexible scheduling</li>
+                    <li>Affordable pricing</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Our Guarantee</h3>
+                <p>We guarantee 100% satisfaction with all our services. If you're not happy, we'll re-clean the area at no additional cost.</p>
+                <a href="https://github.com" target="_blank">Visit our GitHub for more resources</a>
+            </div>
+        </section>
+
+        <!-- CSS Practical Demos -->
+        <section>
+            <h2>CSS Practical Demonstrations</h2>
+            
+            <!-- Box Model Demo -->
+            <div class="box-model-demo">
+                <h3>Box Model Example</h3>
+                <p>This div demonstrates the CSS box model with margin, padding, and border properties.</p>
+            </div>
+            
+            <!-- Positioning Demo -->
+            <div class="positioning-demo">
+                <h3>Positioning Examples</h3>
+                <div class="relative-box">Relative Position</div>
+                <div class="absolute-box">Absolute Position</div>
+            </div>
+            
+            <!-- CSS Units Demo -->
+            <div class="parent-font">
+                <h3>CSS Units Comparison</h3>
+                <p class="px-unit">This text uses px units (16px)</p>
+                <p class="em-unit">This text uses em units (1.5em)</p>
+                <p class="rem-unit">This text uses rem units (1.2rem)</p>
+            </div>
+            
+            <!-- Color Formats Demo -->
+            <div>
+                <h3>Color Formats</h3>
+                <p class="rgb-color">This text uses RGB color format</p>
+                <p class="hex-color">This text uses HEX color format</p>
+                <p class="hsl-color">This text uses HSL color format</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="contact-info">
+            <p>Email: info@m-safi.com | Phone: (555) 123-4567</p>
+            <p>Address: 123 Clean Street, Sparkle City, SC 12345</p>
+        </div>
+        <p>&copy; 2023 M-Safi Cleaning Services. All rights reserved.</p>
+    </footer>
+</body>
+</html>
